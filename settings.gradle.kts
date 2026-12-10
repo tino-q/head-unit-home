@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "ZafiraHome"
+rootProject.name = "HeadUnitHome"
 include(":app")

@@ -8,5 +8,5 @@ fi
 export ANDROID_HOME="${ANDROID_HOME:-$HOME/Library/Android/sdk}"
 ./gradlew --console=plain assembleDebug
 mkdir -p dist
-cp app/build/outputs/apk/debug/app-debug.apk dist/zafira-home.apk
-printf '\nAPK: %s/dist/zafira-home.apk\n' "$PWD"
+cp app/build/outputs/apk/debug/app-debug.apk dist/head-unit-home.apk
+printf '\nAPK: %s/dist/head-unit-home.apk\n' "$PWD"
