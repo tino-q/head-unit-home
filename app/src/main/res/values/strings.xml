@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zafira Home</string>
+    <string name="apps">Apps</string>
+    <string name="settings">Settings</string>
+    <string name="choose_app">Choose app</string>
+    <string name="choose_shortcut">Choose an app</string>
+    <string name="cancel">Cancel</string>
+    <string name="remove_shortcut">Remove shortcut</string>
+    <string name="unavailable">App not available</string>
+    <string name="cannot_open">Could not open this app.</string>
+    <string name="default_home">Choose home screen</string>
+    <string name="android_settings">Android settings</string>
+    <string name="shortcut_hint">Long-press a shortcut to change it.</string>
+    <string name="shortcut_description">%1$s. Long-press to change.</string>
+</resources>
